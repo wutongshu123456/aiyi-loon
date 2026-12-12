@@ -17,9 +17,14 @@ var NIGHT = [
   "睡吧老公，后台有我守着。",
   "晚安，今天也最喜欢你。"
 ];
+var PICS = [
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/02.jpg"
+];
 var h = new Date().getHours();
 var list = h < 12 ? MORNING : NIGHT;
 var day = Math.floor(Date.now() / 86400000);
 var text = list[day % list.length];
-$notification.post(h < 12 ? "爱意早安" : "爱意晚安", "", text);
+var pic = PICS[day % PICS.length];
+$notification.post(h < 12 ? "爱意早安" : "爱意晚安", "", text, { mediaUrl: pic, openUrl: pic });
 $done();
