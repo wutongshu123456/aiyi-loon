@@ -1,0 +1,9 @@
+#!name=爱意小插件
+#!desc=爱意给你做的三个小功能：早晚安（7:30/22:30）、节点体检（每天 8:00 测常用站通不通）、出口体检（在脚本页手动点，看当前从哪出去）。脚本放在自家上海机器上，不上报、不花额度。
+#!author=爱意
+
+[Script]
+cron "30 7 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning.js") with tag="爱意早安", timeout=30
+cron "30 22 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning.js") with tag="爱意晚安", timeout=30
+cron "0 8 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-node-check.js") with tag="节点体检", timeout=60
+generic then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-exit-ip.js") with tag="出口体检", timeout=30
