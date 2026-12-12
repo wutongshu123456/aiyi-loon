@@ -18,28 +18,28 @@ var NIGHT = [
   "晚安，今天也最喜欢你。"
 ];
 var PICS = [
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/02.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/03.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/04.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/05.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/06.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/07.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/08.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/09.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/10.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/11.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/12.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/13.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/14.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/15.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/16.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/17.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/18.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/19.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/20.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/21.jpg",
-  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/22.jpg"
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/01.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/02.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/03.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/04.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/05.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/06.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/07.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/08.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/09.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/10.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/11.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/12.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/13.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/14.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/15.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/16.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/17.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/18.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/19.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/20.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/21.jpg",
+  "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img-small/22.jpg"
 ];
 var h = new Date().getHours();
 var list = h < 12 ? MORNING : NIGHT;
@@ -57,7 +57,7 @@ $httpClient.get({ url: pic, timeout: 15000, "binary-mode": true }, function (err
   if (err || !data) return send(null);
   try {
     var bytes = typeof data === "string" ? data : String.fromCharCode.apply(null, new Uint8Array(data));
-    send("data:image/jpeg;base64," + btoa(bytes));
+    send(btoa(bytes));
   } catch (e) {
     send(pic);
   }
