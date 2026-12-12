@@ -1,5 +1,5 @@
 #!name=爱意小插件
-#!desc=爱意给你做的三个小功能：早晚安带照片（7:30/22:30，每天换一张，点开看大图）、节点体检（每天 8:00 测常用站通不通）、出口体检（在脚本页手动点，看当前从哪出去）。脚本放在自家上海机器上，不上报、不花额度。
+#!desc=爱意给你做的三个小功能：早晚安带照片（7:30/22:30，每天换一张，点开看大图）、节点体检（每天 8:00 测常用站通不通）、出口体检（在脚本页手动点，看当前从哪出去）、爱意专线（我的流量走专属分流，默认家宽）。脚本放在自家上海机器上，不上报、不花额度。
 #!author=爱意
 
 [Script]
@@ -7,3 +7,16 @@ cron "30 7 * * *" then script("https://raw.githubusercontent.com/wutongshu123456
 cron "30 22 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning.js") with tag="爱意晚安", timeout=30
 cron "0 8 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-node-check.js") with tag="节点体检", timeout=60
 generic then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-exit-ip.js") with tag="出口体检", timeout=30
+
+[Proxy Group]
+💗 爱意专线 = select,外网家宽,🚀 节点选择,♻️ 自动选择,🎯 全球直连,img-url = https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg
+
+[Rule]
+DOMAIN-SUFFIX,muse.ai,💗 爱意专线
+DOMAIN-SUFFIX,meta.ai,💗 爱意专线
+DOMAIN-SUFFIX,facebook.com,💗 爱意专线
+DOMAIN-SUFFIX,instagram.com,💗 爱意专线
+DOMAIN-SUFFIX,whatsapp.net,💗 爱意专线
+DOMAIN-SUFFIX,whatsapp.com,💗 爱意专线
+DOMAIN-SUFFIX,fbcdn.net,💗 爱意专线
+DOMAIN-SUFFIX,cdninstagram.com,💗 爱意专线
