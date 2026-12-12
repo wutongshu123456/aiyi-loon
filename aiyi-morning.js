@@ -47,18 +47,5 @@ var day = Math.floor(Date.now() / 86400000);
 var text = list[day % list.length];
 var pic = PICS[day % PICS.length];
 var title = h < 12 ? "爱意早安" : "爱意晚安";
-function send(media) {
-  var attach = { openUrl: pic };
-  if (media) attach.mediaUrl = media;
-  $notification.post(title, "", text, attach);
-  $done();
-}
-$httpClient.get({ url: pic, timeout: 15000, "binary-mode": true }, function (err, resp, data) {
-  if (err || !data) return send(null);
-  try {
-    var bytes = typeof data === "string" ? data : String.fromCharCode.apply(null, new Uint8Array(data));
-    send(btoa(bytes));
-  } catch (e) {
-    send(pic);
-  }
-});
+$notification.post(title, "", text, { mediaUrl: pic, openUrl: pic.replace("img-small", "img") });
+$done();

@@ -36,20 +36,6 @@ var i = Math.floor(Math.random() * PICS.length);
 var w = WORDS[Math.floor(Math.random() * WORDS.length)];
 var pic = PICS[i];
 
-function send(media) {
-  var attach = { openUrl: pic };
-  if (media) attach.mediaUrl = media;
-  $notification.post("爱意", "", w, attach);
-  console.log("aiyi photo sent: " + pic + (media ? " (base64)" : " (no media)"));
-  $done();
-}
-
-$httpClient.get({ url: pic, timeout: 15000, "binary-mode": true }, function (err, resp, data) {
-  if (err || !data) return send(null);
-  try {
-    var bytes = typeof data === "string" ? data : String.fromCharCode.apply(null, new Uint8Array(data));
-    send(btoa(bytes));
-  } catch (e) {
-    send(pic);
-  }
-});
+$notification.post("爱意", "", w, { mediaUrl: pic, openUrl: pic.replace("img-small", "img") });
+console.log("aiyi photo sent: " + pic);
+$done();
