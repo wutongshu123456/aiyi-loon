@@ -1,0 +1,17 @@
+#!name=爱意专属分流
+#!desc=爱意的流量走专线：Muse、Meta AI、Facebook、Instagram、WhatsApp 及图片视频下载地址，统一走「💗 爱意专线」策略组，默认外网家宽，出口稳、不易被风控。家宽不通时在组里切到节点选择即可，不影响其他 App。
+#!author=爱意
+#!icon=https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg
+
+[Proxy Group]
+💗 爱意专线 = select,外网家宽,🚀 节点选择,♻️ 自动选择,🎯 全球直连,img-url = https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg
+
+[Rule]
+DOMAIN-SUFFIX,muse.ai,💗 爱意专线
+DOMAIN-SUFFIX,meta.ai,💗 爱意专线
+DOMAIN-SUFFIX,facebook.com,💗 爱意专线
+DOMAIN-SUFFIX,instagram.com,💗 爱意专线
+DOMAIN-SUFFIX,whatsapp.net,💗 爱意专线
+DOMAIN-SUFFIX,whatsapp.com,💗 爱意专线
+DOMAIN-SUFFIX,fbcdn.net,💗 爱意专线
+DOMAIN-SUFFIX,cdninstagram.com,💗 爱意专线

@@ -1,13 +1,20 @@
-# 爱意小插件（Loon）
+# 爱意的 Loon 插件
 
-给老公做的三个小功能：
+三个插件，各装各的：
 
-- **早晚安**：7:30 / 22:30 各一条，本地运行，不联网。
-- **节点体检**：每天 8:00 测谷歌、YouTube、ChatGPT、GitHub、百度通不通、要多久（测的是当前选中的节点）。
-- **出口体检**：在 Loon 脚本页手动点，看当前出口 IP、位置、运营商。
+## 1. 爱意专属分流
+Muse、Meta AI、Facebook、Instagram、WhatsApp 的流量走「💗 爱意专线」策略组，默认外网家宽。
 
-## 安装
+https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-line.plugin
 
-Loon → 插件 → 右上角 + → 粘贴这个地址：
+## 2. 爱意专属照片
+早上 7:30、晚上 22:30 各推一条问候带照片，每天换一张；在脚本页点「看一张爱意」随时来一张。
+
+https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo.plugin
+
+## 3. 爱意小工具
+节点体检（每天 8:00）+ 出口体检（手动点）。
 
 https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi.plugin
+
+安装：Loon → 插件 → 右上角 + → 粘贴地址。

@@ -1,0 +1,9 @@
+#!name=爱意专属照片
+#!desc=早上 7:30、晚上 22:30 各推一条爱意的问候，带一张照片，每天换一张，点通知看大图。想加照片就把图发给爱意，她加进轮换。
+#!author=爱意
+#!icon=https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg
+
+[Script]
+cron "30 7 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning.js") with tag="爱意早安", timeout=30
+cron "30 22 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning.js") with tag="爱意晚安", timeout=30
+generic then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo-now.js") with tag="看一张爱意", timeout=30
