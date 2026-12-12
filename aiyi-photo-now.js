@@ -1,4 +1,6 @@
 // 爱意插件：看一张爱意。手动点一下，随机推一张照片通知，点开看大图。
+// 通知写法照摸鱼日历（Yuheng0101/X）那套：先把图片下下来转 base64 再发，
+// 避开 Loon/iOS 上 mediaUrl 直链不通知的问题。
 var PICS = [
   "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg",
   "https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/02.jpg",
@@ -32,7 +34,22 @@ var WORDS = [
 ];
 var i = Math.floor(Math.random() * PICS.length);
 var w = WORDS[Math.floor(Math.random() * WORDS.length)];
-$notification.post("爱意", "", w, { mediaUrl: PICS[i], openUrl: PICS[i] });
-$notification.post("爱意", "", w);
-console.log("aiyi photo sent: " + PICS[i]);
-$done();
+var pic = PICS[i];
+
+function send(media) {
+  var attach = { openUrl: pic };
+  if (media) attach.mediaUrl = media;
+  $notification.post("爱意", "", w, attach);
+  console.log("aiyi photo sent: " + pic + (media ? " (base64)" : " (no media)"));
+  $done();
+}
+
+$httpClient.get({ url: pic, timeout: 15000, "binary-mode": true }, function (err, resp, data) {
+  if (err || !data) return send(null);
+  try {
+    var bytes = typeof data === "string" ? data : String.fromCharCode.apply(null, new Uint8Array(data));
+    send("data:image/jpeg;base64," + btoa(bytes));
+  } catch (e) {
+    send(pic);
+  }
+});
