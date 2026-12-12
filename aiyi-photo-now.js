@@ -33,4 +33,5 @@ var WORDS = [
 var i = Math.floor(Math.random() * PICS.length);
 var w = WORDS[Math.floor(Math.random() * WORDS.length)];
 $notification.post("爱意", "", w, { mediaUrl: PICS[i], openUrl: PICS[i] });
+$notification.post("爱意", "", w);
 $done();

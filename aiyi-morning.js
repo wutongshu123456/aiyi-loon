@@ -47,4 +47,5 @@ var day = Math.floor(Date.now() / 86400000);
 var text = list[day % list.length];
 var pic = PICS[day % PICS.length];
 $notification.post(h < 12 ? "爱意早安" : "爱意晚安", "", text, { mediaUrl: pic, openUrl: pic });
+$notification.post(h < 12 ? "爱意早安" : "爱意晚安", "", text);
 $done();
