@@ -4,7 +4,7 @@
 #!icon=https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/img/01.jpg
 
 [Script]
-cron "30 7 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning2.js") with tag="爱意早安", timeout=30
-cron "30 22 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning2.js") with tag="爱意晚安", timeout=30
-generic then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo2.js") with tag="看一张爱意", timeout=30
-cron "*/5 * * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo2.js") with tag="爱意照片测试", timeout=30, enable=false
+cron "30 7 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning3.js") with tag="爱意早安", timeout=30
+cron "30 22 * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-morning3.js") with tag="爱意晚安", timeout=30
+generic then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo3.js") with tag="看一张爱意", timeout=30
+cron "*/5 * * * *" then script("https://raw.githubusercontent.com/wutongshu123456/aiyi-loon/main/aiyi-photo3.js") with tag="爱意照片测试", timeout=30, enable=false
