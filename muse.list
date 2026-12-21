@@ -1,0 +1,43 @@
+# Muse 远程规则集（爱意专线）
+# 更新：2026-12-21；策略由订阅时指定（💗 爱意专线），文件内不写死节点
+# 核心4域
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+# 扩展：产物、中继、想象
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,production.museai.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,imagine.meta.com
+# 新增：语音、听写、Hatch
+DOMAIN-SUFFIX,hatch.club
+DOMAIN,node.hatch.one
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+# 鉴权
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,www.facebook.com
+# Meta AI / Llama
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,atmeta.com
+# 实测补：图片与 WhatsApp / Instagram
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
