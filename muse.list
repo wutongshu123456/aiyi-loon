@@ -43,3 +43,12 @@ DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 # 应收尽收：关键词兜底
 DOMAIN-KEYWORD,muse-spark
+# 应收尽收扩围: 不确定候选全收
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,hatch.one
+DOMAIN,ep7.facebook.com
+DOMAIN-KEYWORD,metaai
+DOMAIN,gateway.push.apple.com
+DOMAIN,buy.itunes.apple.com
+DOMAIN,maps.apple.com
+DOMAIN-SUFFIX,apple-mapkit.com
