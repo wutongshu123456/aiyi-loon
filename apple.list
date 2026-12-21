@@ -17,3 +17,12 @@ DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,apple.news
+
+# 证书吊销校验 OCSP/CRL（2026-12-21 实测：ocsp.digicert.com 被动画疯集甩去台湾节点失败，商店无法安装；国内直连实测通）
+DOMAIN,ocsp.digicert.com
+DOMAIN,crl3.digicert.com
+DOMAIN,crl4.digicert.com
+DOMAIN,ocsp.sectigo.com
+DOMAIN,crl.sectigo.com
+DOMAIN,ocsp.globalsign.com
+DOMAIN,ocsp.entrust.net
