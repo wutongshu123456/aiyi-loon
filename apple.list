@@ -1,0 +1,19 @@
+# Apple 商店直连远程规则集
+# 更新：2026-12-21；策略由订阅时指定（DIRECT），文件内不写死策略
+# 商店与系统服务核心域（后缀覆盖全部子域：apps/itunes/search/init/buy/push/maps/xp/swdist 等）
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,cdn-apple.com
+# iCloud 与 CloudKit
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+# 地图、DNS 与其他 Apple 基础设施
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+DOMAIN-SUFFIX,apple.news
