@@ -41,3 +41,5 @@ DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
+# 应收尽收：关键词兜底
+DOMAIN-KEYWORD,muse-spark
