@@ -1,4 +1,10 @@
 DOMAIN-SUFFIX,cue.im
 DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.ai
 DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,manus.computer
+DOMAIN-SUFFIX,manus.space
+DOMAIN-SUFFIX,manus.game
+DOMAIN,manus.go.link
+DOMAIN,cue-app.go.link
 IP-CIDR,100.99.90.5/32,no-resolve

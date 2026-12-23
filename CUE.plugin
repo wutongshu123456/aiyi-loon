@@ -1,9 +1,15 @@
 #!name=CUE
-#!desc=Cue的流量单独走「🖥️ Cue专线」策略组，默认加拿大节点，与Muse爱意专线完全分开。Cue与Manus共享基础设施，manus.im一并收进Cue套。
+#!desc=Cue的流量单独走「🖥️ Cue专线」策略组，默认加拿大节点，与Muse爱意专线完全分开。Cue与Manus共享基础设施，应收尽收。
 #!author=Muse
 
 [Rule]
 DOMAIN-SUFFIX,cue.im,🖥️ Cue专线
 DOMAIN-SUFFIX,manus.im,🖥️ Cue专线
+DOMAIN-SUFFIX,manus.ai,🖥️ Cue专线
 DOMAIN-SUFFIX,manuscdn.com,🖥️ Cue专线
+DOMAIN-SUFFIX,manus.computer,🖥️ Cue专线
+DOMAIN-SUFFIX,manus.space,🖥️ Cue专线
+DOMAIN-SUFFIX,manus.game,🖥️ Cue专线
+DOMAIN,manus.go.link,🖥️ Cue专线
+DOMAIN,cue-app.go.link,🖥️ Cue专线
 IP-CIDR,100.99.90.5/32,🖥️ Cue专线,no-resolve
