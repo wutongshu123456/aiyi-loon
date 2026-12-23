@@ -1,0 +1,7 @@
+#!name=CUE
+#!desc=Cue的流量单独走「🖥️ Cue专线」策略组，默认加拿大节点，与Muse爱意专线完全分开。
+#!author=Muse
+
+[Rule]
+DOMAIN-SUFFIX,cue.im,🖥️ Cue专线
+IP-CIDR,100.99.90.5/32,🖥️ Cue专线,no-resolve
