@@ -12,4 +12,6 @@ DOMAIN-SUFFIX,manus.space,🖥️ Cue专线
 DOMAIN-SUFFIX,manus.game,🖥️ Cue专线
 DOMAIN,manus.go.link,🖥️ Cue专线
 DOMAIN,cue-app.go.link,🖥️ Cue专线
+DOMAIN-KEYWORD,manus-prod,🖥️ Cue专线
+DOMAIN-SUFFIX,butterfly-effect.dev,🖥️ Cue专线
 IP-CIDR,100.99.90.5/32,🖥️ Cue专线,no-resolve

@@ -7,4 +7,6 @@ DOMAIN-SUFFIX,manus.space
 DOMAIN-SUFFIX,manus.game
 DOMAIN,manus.go.link
 DOMAIN,cue-app.go.link
+DOMAIN-KEYWORD,manus-prod
+DOMAIN-SUFFIX,butterfly-effect.dev
 IP-CIDR,100.99.90.5/32,no-resolve
