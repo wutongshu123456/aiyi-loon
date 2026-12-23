@@ -5,4 +5,5 @@
 [Rule]
 DOMAIN-SUFFIX,cue.im,🖥️ Cue专线
 DOMAIN-SUFFIX,manus.im,🖥️ Cue专线
+DOMAIN-SUFFIX,manuscdn.com,🖥️ Cue专线
 IP-CIDR,100.99.90.5/32,🖥️ Cue专线,no-resolve
