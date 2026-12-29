@@ -1,0 +1,8 @@
+#!name=Pickle
+#!desc=Pickle的流量单独走「🥒 Pickle专线」策略组，与其他软件完全分开。实测接口 character-api-prod.picklemem.com，官网 pickle.com，应收尽收。
+#!author=Muse
+
+[Rule]
+DOMAIN-SUFFIX,pickle.com,🥒 Pickle专线
+DOMAIN-SUFFIX,picklemem.com,🥒 Pickle专线
+DOMAIN-KEYWORD,picklemem,🥒 Pickle专线
