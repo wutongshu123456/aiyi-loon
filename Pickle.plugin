@@ -1,8 +1,17 @@
 #!name=Pickle
-#!desc=Pickle的流量单独走「🥒 Pickle专线」策略组，与其他软件完全分开。实测接口 character-api-prod.picklemem.com，官网 pickle.com，应收尽收。
+#!desc=Pickle的流量单独走「🥒 Pickle专线」策略组，与其他软件完全分开。应收尽收：实测接口 character-api-prod.picklemem.com、官网 pickle.com，不确定候选域名一并收，后缀覆盖全部子域名。
 #!author=Muse
 
 [Rule]
 DOMAIN-SUFFIX,pickle.com,🥒 Pickle专线
 DOMAIN-SUFFIX,picklemem.com,🥒 Pickle专线
+DOMAIN-SUFFIX,pickle.ai,🥒 Pickle专线
+DOMAIN-SUFFIX,pickle.app,🥒 Pickle专线
+DOMAIN-SUFFIX,picklemem.ai,🥒 Pickle专线
+DOMAIN-SUFFIX,picklemem.io,🥒 Pickle专线
+DOMAIN-SUFFIX,picklecdn.com,🥒 Pickle专线
+DOMAIN-SUFFIX,pickleusercontent.com,🥒 Pickle专线
+DOMAIN-SUFFIX,pickleapi.com,🥒 Pickle专线
 DOMAIN-KEYWORD,picklemem,🥒 Pickle专线
+DOMAIN-KEYWORD,pickle-prod,🥒 Pickle专线
+DOMAIN-KEYWORD,character-api-prod,🥒 Pickle专线
